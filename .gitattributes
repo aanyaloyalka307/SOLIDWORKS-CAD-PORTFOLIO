@@ -1,0 +1,4 @@
+*.SLDPRT binary
+*.STEP   -diff linguist-generated
+*.x_t    -diff linguist-generated
+*.stl    -diff linguist-generated
